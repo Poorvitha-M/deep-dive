@@ -1,0 +1,5 @@
+1. Total Customers = Count of all customers  
+2. Top Segment = Segment with highest count  
+3. Top State = State with highest customers  
+4. Average Name Length = Mean of name_length  
+5. Customer Distribution = Count by segment/state  
